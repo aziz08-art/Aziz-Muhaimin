@@ -1,58 +1,36 @@
-# 📚 APLIKASI PERPUSTAKAAN MINI
+# 📚 Perpustakaan Mini - Python
 
-## 1. Deskripsi Projek
-Aplikasi Perpustakaan Mini merupakan program sederhana berbasis Java yang digunakan untuk mengelola data buku di perpustakaan. Aplikasi ini dibuat untuk mempermudah proses pengelolaan buku, pencarian, peminjaman, dan pengembalian buku.
+Program perpustakaan sederhana untuk mengelola data buku.
+Dibuat menggunakan bahasa pemrograman **Python**.
 
-## 2. Tujuan
-- Mempermudah pengelolaan data buku.
-- Mempermudah pencarian buku.
-- Mencatat status ketersediaan buku.
-- Membantu proses peminjaman dan pengembalian buku.
+## ✨ Fitur
 
-## 3. Fitur Aplikasi
-1. **Tambah Buku** – Menambahkan data buku baru.
-2. **Tampilkan Buku** – Menampilkan seluruh daftar buku.
-3. **Ubah Buku** – Mengubah judul dan nama penulis.
-4. **Hapus Buku** – Menghapus data buku.
-5. **Pinjam Buku** – Mengubah status buku menjadi dipinjam.
-6. **Kembalikan Buku** – Mengubah status buku menjadi tersedia.
-7. **Cari Buku** – Mencari buku berdasarkan judul atau nomor buku.
+1. Tambah Buku
+2. Tampilkan Buku
+3. Ubah Buku
+4. Hapus Buku
+5. Pinjam Buku
+6. Kembalikan Buku
+7. Cari Buku
+8. Keluar
 
-## 4. Spesifikasi Aplikasi
-- Bahasa pemrograman: Java
-- Platform coding: Programiz Online Compiler
-- Kapasitas maksimal: 100 buku
-- Data awal: 10 buku
-- Penyimpanan: File buku.txt (pada platform yang mendukung penyimpanan file permanen).
+## 🛠️ Teknologi yang Digunakan
 
-## 5. Use Case Diagram
-Diagram ini menggambarkan hubungan pengguna dengan fitur-fitur yang tersedia dalam aplikasi Perpustakaan Mini.
+- Bahasa: Python
+- Penyimpanan: File `buku.txt`
+- Editor: Programiz / VS Code
 
-![Use Case Diagram](diagram/usecase.png)
+## 📂 Struktur File
 
-## 6. Flowchart
-Flowchart menggambarkan alur kerja aplikasi mulai dari program dijalankan, pemilihan menu, pengelolaan buku, hingga program selesai.
+- `main.py` - Program utama
+- `buku.txt` - File penyimpanan data buku (otomatis dibuat)
+- `Flowchart.png` - Flowchart program
+- `Usecase.png` - Usecase diagram
 
-![Flowchart](diagram/flowchart.png)
+## ▶️ Cara Menjalankan
 
-## 7. Screenshot Program
+1. Buka `main.py` di Programiz / VS Code
+2. Pencet tombol **Run**
+3. Pilih menu 1 - 8
 
-### Tampilan Coding
-![Screenshot Coding](screenshot/code.png)
-
-### Tampilan Output
-![Screenshot Output](screenshot/output.png)
-
-## 8. Cara Menjalankan Program
-1. Buka Programiz Online Java Compiler.
-2. Salin kode program dari file Main.java.
-3. Tempelkan kode ke editor Programiz.
-4. Klik tombol Run.
-5. Pilih menu sesuai kebutuhan.
-6. Ikuti petunjuk yang muncul pada layar.
-
-## 9. Kesimpulan
-Aplikasi Perpustakaan Mini dibuat untuk membantu pengelolaan data buku secara sederhana. Dengan adanya fitur tambah, tampilkan, ubah, hapus, cari, pinjam, dan kembalikan buku, pengelolaan perpustakaan menjadi lebih mudah dan terstruktur.
-
----
-**Projek Aplikasi Perpustakaan Mini – Java**
+Contoh:
