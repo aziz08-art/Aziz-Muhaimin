@@ -1,62 +1,50 @@
-📚 Perpustakaan Mini - Python
+# 📚 Perpustakaan Mini
 
-Program perpustakaan sederhana untuk mengelola data buku.
-Dibuat menggunakan bahasa pemrograman *Python* untuk tugas KKA.
+**Nama:** Aziz muhaimin
+**Kelas:** X PPLG
+**No. Absen:** 08
 
-*Nama:* Aziz Muhaimin
-*Aplikasi:* Ruang Baca - Perpustakaan Aziz
+## 📖 Deskripsi Proyek
+Perpustakaan Mini adalah program sederhana berbasis Python untuk mengelola data buku di perpustakaan. Program ini dibuat untuk memenuhi tugas Informatika tentang Sistem Informasi Perpustakaan.
 
-✨ Fitur
+Program ini dapat menambah, menampilkan, mencari, menghapus, dan meminjam buku.
 
+## ✨ Fitur Program
 1. Tambah Buku
 2. Tampilkan Buku
-3. Ubah Buku
+3. Cari Buku
 4. Hapus Buku
 5. Pinjam Buku
 6. Kembalikan Buku
-7. Cari Buku
-8. Keluar (Otomatis Simpan Data)
+7. Lihat Buku yang Dipinjam
+8. Keluar
 
-🛠️ Teknologi yang Digunakan
+## 🗂️ Struktur File
+- Main.py - Program utama
+- README.md - Dokumentasi proyek
+- Flowchart.png - Flowchart program
+- Usecase.png - Use Case Diagram
+- UI_Mockup.png - Desain UI aplikasi
+- Screenshot_Program.jpg - Bukti program berjalan
 
-- Bahasa: Python
-- Penyimpanan: File `buku.txt` (otomatis dibuat)
-- Editor: Programiz / VS Code
-- Desain UI: Figma
+## ▶️ Cara Menjalankan
+1. Buka file `Main.py` di Programiz / VS Code
+2. Pencet tombol **Run**
+3. Pilih menu 1-8 sesuai kebutuhan
 
-📂 Struktur File
-
-- `Main.py` - Program utama
-- `buku.txt` - File penyimpanan data buku
-- `Algoritma_Pseudocode.md` - Algoritma dan Pseudocode program
-- `Flowchart.png` - Flowchart program
-- `Usecase.png` - Use Case Diagram
-- `UI_Mockup.png` - Mockup UI 7 layar
-- `Screenshot_Program.png` - Screenshot program saat dijalankan
-
-▶️ Cara Menjalankan
-
-1. Buka `Main.py` di Programiz / VS Code
-2. Pencet tombol *Run*
-3. Pilih menu 1 - 8
-4. Data buku otomatis tersimpan di `buku.txt`
-
-🧠 Algoritma & Pseudocode
-
-Lihat file lengkap di: [Algoritma_Pseudocode.md](Algoritma_Pseudocode.md)
-
-📊 Flowchart
-
+## 🔄 Flowchart
 ![Flowchart](Flowchart.png)
 
-👤 Use Case Diagram
-
+## 👤 Use Case Diagram
 ![Usecase](Usecase.png)
 
-🎨 Mockup UI
-
+## 🎨 Desain UI / Mockup
 ![UI Mockup](UI_Mockup.png)
 
-📸 Screenshot Program
-
+## 🖥️ Screenshot Program
 ![Screenshot Program](Screenshot_Program.jpg)
+
+## 🛠️ Teknologi yang Digunakan
+- Bahasa Pemrograman: Python
+- Platform: Programiz
+- GitHub untuk dokumentasi
