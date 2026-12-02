@@ -1,9 +1,12 @@
-# 📚 Perpustakaan Mini - Python
+📚 Perpustakaan Mini - Python
 
 Program perpustakaan sederhana untuk mengelola data buku.
-Dibuat menggunakan bahasa pemrograman **Python**.
+Dibuat menggunakan bahasa pemrograman *Python* untuk tugas KKA.
 
-## ✨ Fitur
+*Nama:* Aziz Muhaimin
+*Aplikasi:* Ruang Baca - Perpustakaan Aziz
+
+✨ Fitur
 
 1. Tambah Buku
 2. Tampilkan Buku
@@ -12,25 +15,48 @@ Dibuat menggunakan bahasa pemrograman **Python**.
 5. Pinjam Buku
 6. Kembalikan Buku
 7. Cari Buku
-8. Keluar
+8. Keluar (Otomatis Simpan Data)
 
-## 🛠️ Teknologi yang Digunakan
+🛠️ Teknologi yang Digunakan
 
 - Bahasa: Python
-- Penyimpanan: File `buku.txt`
+- Penyimpanan: File `buku.txt` (otomatis dibuat)
 - Editor: Programiz / VS Code
+- Desain UI: Figma
 
-## 📂 Struktur File
+📂 Struktur File
 
-- `main.py` - Program utama
-- `buku.txt` - File penyimpanan data buku (otomatis dibuat)
+- `Main.py` - Program utama
+- `buku.txt` - File penyimpanan data buku
+- `Algoritma_Pseudocode.md` - Algoritma dan Pseudocode program
 - `Flowchart.png` - Flowchart program
-- `Usecase.png` - Usecase diagram
+- `Usecase.png` - Use Case Diagram
+- `UI_Mockup.png` - Mockup UI 7 layar
+- `Screenshot_Program.png` - Screenshot program saat dijalankan
 
-## ▶️ Cara Menjalankan
+▶️ Cara Menjalankan
 
-1. Buka `main.py` di Programiz / VS Code
-2. Pencet tombol **Run**
+1. Buka `Main.py` di Programiz / VS Code
+2. Pencet tombol *Run*
 3. Pilih menu 1 - 8
+4. Data buku otomatis tersimpan di `buku.txt`
 
-Contoh:
+🧠 Algoritma & Pseudocode
+
+Lihat file lengkap di: [Algoritma_Pseudocode.md](Algoritma_Pseudocode.md)
+
+📊 Flowchart
+
+![Flowchart](Flowchart.png)
+
+👤 Use Case Diagram
+
+![Usecase](Usecase.png)
+
+🎨 Mockup UI
+
+![UI Mockup](UI_Mockup.png)
+
+📸 Screenshot Program
+
+![Screenshot Program](Screenshot_Program.png)
