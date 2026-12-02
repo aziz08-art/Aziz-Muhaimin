@@ -59,4 +59,4 @@ Lihat file lengkap di: [Algoritma_Pseudocode.md](Algoritma_Pseudocode.md)
 
 📸 Screenshot Program
 
-![Screenshot Program](Screenshot_Program.png)
+![Screenshot Program](Screenshot_Program.jpg)
